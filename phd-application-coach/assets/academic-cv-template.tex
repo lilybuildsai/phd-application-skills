@@ -1,0 +1,69 @@
+% Anonymous academic CV template for PhD applications.
+% Compiler: pdfLaTeX. Replace placeholders only with verified applicant facts.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+\definecolor{accent}{HTML}{17365D}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.2em,topsep=1pt,itemsep=1pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\newcommand{\entry}[3]{\textbf{#1}\hfill{\small #3}\\#2\par}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Jone Doe}\\[3pt]
+Prospective PhD Applicant\\[3pt]
+Example City, Example Country \quad $\vert$ \quad +00 000 000 0000 \quad $\vert$ \quad
+\href{mailto:jone.doe@example.com}{jone.doe@example.com}\\[2pt]
+\href{https://example.com}{Research profile}
+\end{center}
+\vspace{-4pt}
+
+\section{Research Interests}
+[Problem area]; [method]; [application domain]; [research question].
+
+\section{Education}
+\entry{Example University}{Example degree in Example Field \quad GPA: [value/scale]}{20XX -- 20XX}
+\begin{itemize}
+  \item Thesis: [verified title]. Advisor: [verified name and title].
+\end{itemize}
+
+\section{Publications and Manuscripts}
+\textbf{Peer-reviewed publications}
+\begin{enumerate}[leftmargin=1.7em,topsep=1pt,itemsep=3pt]
+  \item \textbf{Jone Doe}, A. Collaborator. ``[Example title].'' \textit{Example Venue}, 20XX. [DOI or canonical URL]
+\end{enumerate}
+\textbf{Manuscripts under review}
+\begin{enumerate}[leftmargin=1.7em,topsep=1pt,itemsep=3pt]
+  \item \textbf{Jone Doe}, B. Collaborator. ``[Example manuscript title].'' Under review, 20XX.
+\end{enumerate}
+
+\section{Selected Research Experience}
+\entry{Example Research Project \textnormal{-- Example University}}{Research assistant; Advisor: [verified name]}{20XX -- 20XX}
+\begin{itemize}
+  \item Investigated [question] using [method/artifact]; found or produced [verified result].
+  \item Contributed [specific personal contribution] and released [verified output/link].
+\end{itemize}
+
+\section{Selected Honors and Awards}
+\begin{itemize}
+  \item \textit{Award name}, granting body, 20XX.
+\end{itemize}
+
+\section{Technical and Language Skills}
+\textbf{Methods/Programming:} [verified methods, software, or languages].\\
+\textbf{Languages:} [language and verified score/level, if useful].
+
+\end{document}

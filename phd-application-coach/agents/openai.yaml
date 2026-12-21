@@ -1,0 +1,4 @@
+interface:
+  display_name: "博士申请全流程"
+  short_description: "从准备清单到导师确认、定制材料、申请轮次和下一步待办"
+  default_prompt: "Use $phd-application-coach to show my current PhD-application stage, what I still need, and my next three actions from the information I already have."
